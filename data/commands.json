@@ -1,0 +1,175 @@
+{
+  "voice_commands": {
+    "приветствия": {
+      "привет": {
+        "action": "greet",
+        "response": "Приветствую вас!",
+        "sound": "system/hi"
+      },
+      "доброе утро": {
+        "action": "greet",
+        "response": "Доброе утро! Хорошего дня!",
+        "sound": "system/hi"
+      },
+      "добрый день": {
+        "action": "greet",
+        "response": "Добрый день! Чем могу помочь?",
+        "sound": "system/hi"
+      },
+      "добрый вечер": {
+        "action": "greet",
+        "response": "Добрый вечер! Как прошел ваш день?",
+        "sound": "system/hi"
+      }
+    },
+    
+    "управление режимами": {
+      "активируй игровой режим": {
+        "action": "activate_mode",
+        "params": {
+          "mode": "игровой"
+        },
+        "response": "Активирую игровой режим",
+        "sound": "modes/gamemode"
+      },
+      "включи рабочий режим": {
+        "action": "activate_mode",
+        "params": {
+          "mode": "рабочий"
+        },
+        "response": "Включаю рабочий режим",
+        "sound": "modes/workmode"
+      },
+      "включи мультимедиа режим": {
+        "action": "activate_mode",
+        "params": {
+          "mode": "мультимедиа"
+        },
+        "response": "Активирую мультимедиа режим",
+        "sound": "modes/media_on"
+      },
+      "энергосбережение": {
+        "action": "activate_mode",
+        "params": {
+          "mode": "энергосбережение"
+        },
+        "response": "Включаю режим энергосбережения",
+        "sound": "modes/power_saver"
+      }
+    },
+    
+    "управление звуком": {
+      "громкость (\\d{1,3})": {
+        "action": "set_volume",
+        "params": {
+          "level": "$1"
+        },
+        "regex": true,
+        "response": "Устанавливаю громкость на $1%",
+        "sound": "volume/sound_change"
+      },
+      "выключи звук": {
+        "action": "set_mute",
+        "params": {
+          "state": true
+        },
+        "response": "Звук отключен",
+        "sound": "volume/sound_off"
+      },
+      "включи звук": {
+        "action": "set_mute",
+        "params": {
+          "state": false
+        },
+        "response": "Звук включен",
+        "sound": "volume/sound_change"
+      },
+      "громче": {
+        "action": "volume_up",
+        "response": "Увеличиваю громкость",
+        "sound": "volume/volume_up"
+      },
+      "тише": {
+        "action": "volume_down",
+        "response": "Уменьшаю громкость",
+        "sound": "volume/volume_down"
+      }
+    },
+    
+    "системные команды": {
+      "перезагрузка": {
+        "action": "system_reboot",
+        "requires_confirmation": true,
+        "response": "Подтвердите перезагрузку",
+        "sound": "system/warning"
+      },
+      "выключение": {
+        "action": "system_shutdown",
+        "requires_confirmation": true,
+        "response": "Подтвердите выключение",
+        "sound": "system/warning"
+      },
+      "список команд": {
+        "action": "show_help",
+        "response": "Список доступных команд",
+        "sound": "system/command_remember"
+      },
+      "как дела": {
+        "action": "how_are_you",
+        "response": "Всё отлично, работаю в штатном режиме!",
+        "sound": "system/sys_ready"
+      }
+    },
+    
+    "медиа управление": {
+      "пауза": {
+        "action": "media_pause",
+        "keyboard_shortcut": "space",
+        "response": "Ставлю на паузу",
+        "sound": "system/notification"
+      },
+      "продолжить": {
+        "action": "media_play",
+        "keyboard_shortcut": "space",
+        "response": "Продолжаю воспроизведение",
+        "sound": "system/notification"
+      },
+      "следующий трек": {
+        "action": "media_next",
+        "keyboard_shortcut": "ctrl+right",
+        "response": "Переключаю трек",
+        "sound": "system/notification"
+      },
+      "предыдущий трек": {
+        "action": "media_prev",
+        "keyboard_shortcut": "ctrl+left",
+        "response": "Предыдущий трек",
+        "sound": "system/notification"
+      }
+    }
+  },
+  
+  "cli_commands": {
+    "mode": {
+      "description": "Управление режимами",
+      "actions": {
+        "game": {"call": "activate_mode", "args": {"mode": "игровой"}},
+        "work": {"call": "activate_mode", "args": {"mode": "рабочий"}}
+      }
+    },
+    "volume": {
+      "description": "Управление громкостью",
+      "actions": {
+        "set": {"call": "set_volume", "args": {"level": "$1"}},
+        "mute": {"call": "set_mute", "args": {"state": true}}
+      }
+    }
+  },
+  
+  "metadata": {
+    "version": "1.2",
+    "author": "Rudiktt",
+    "wake_word": "сайори",
+    "default_sound": "system/notification"
+  }
+}

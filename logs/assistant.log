@@ -1,0 +1,266 @@
+2025-08-09 14:53:16 - Sayori - INFO - Ассистент Sayori готов к работе!
+2025-08-09 14:53:16 - Sayori - INFO - Ассистент Sayori готов к работе!
+2025-08-09 14:53:16 - Sayori - INFO - Сайори v1.0 инициализирована...
+2025-08-09 14:53:16 - Sayori - INFO - Сайори v1.0 инициализирована...
+2025-08-09 14:53:16 - Sayori - INFO - Запуск приветствия
+2025-08-09 14:53:16 - Sayori - INFO - Запуск приветствия
+2025-08-09 14:53:16 - Sayori - INFO - Приветствие завершено
+2025-08-09 14:53:16 - Sayori - INFO - Приветствие завершено
+2025-08-09 14:53:16 - Sayori - INFO - Система запущена!
+2025-08-09 14:53:16 - Sayori - INFO - Система запущена!
+2025-08-09 14:53:54 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 14:53:54 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 14:55:19 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 14:55:19 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 14:55:36 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 14:55:36 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:01:52 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:01:52 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:01:57 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:01:57 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:02:05 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:02:05 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:02:12 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:02:12 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:02:17 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:02:17 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:02:27 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:02:27 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:02:40 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:02:40 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:02:48 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:02:48 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:02:57 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:02:57 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:03:07 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:03:07 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:03:17 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:03:17 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:03:28 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:03:28 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:03:39 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:03:39 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:03:47 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:03:47 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:03:52 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:03:52 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:04:00 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:04:00 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:04:09 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:04:09 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:04:15 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:04:15 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:04:21 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:04:21 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:04:29 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:04:29 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:04:38 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:04:38 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:04:42 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:04:42 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:04:53 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:04:53 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:05:04 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:05:04 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:05:12 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:05:12 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:05:20 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:05:20 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:05:24 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:05:24 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:05:35 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:05:35 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:05:49 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:05:49 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:05:57 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:05:57 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:06:04 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:06:04 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:06:18 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:06:18 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:06:26 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:06:26 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:06:30 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:06:30 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:06:33 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:06:33 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:06:42 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:06:42 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:06:56 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:06:56 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:07:05 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:07:05 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:07:10 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:07:10 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:07:21 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:07:21 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:07:34 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:07:34 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:07:38 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:07:38 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:07:54 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:07:54 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:08:06 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:08:06 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:08:17 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-09 15:08:17 - Sayori - ERROR - Ошибка обработки команд: 'Assistant' object has no attribute 'process_command'
+2025-08-10 02:55:47,144 - Assistant - INFO - Компоненты загружены
+2025-08-10 02:55:47,145 - Assistant - INFO - Ассистент инициализирован (без озвучки)
+2025-08-10 02:55:47,145 - Assistant - INFO - Обработка команды: громкость 50
+2025-08-10 02:55:47,145 - Assistant - WARNING - Неизвестная команда: громкость 50
+2025-08-10 02:57:14,995 - Assistant - INFO - Компоненты загружены
+2025-08-10 02:57:14,995 - Assistant - INFO - Ассистент инициализирован (без озвучки)
+2025-08-10 02:57:14,995 - Assistant - INFO - Обработка команды: громкость 50
+2025-08-10 02:57:14,995 - Assistant - WARNING - Неизвестная команда: громкость 50
+2025-08-10 02:57:14,995 - Assistant - INFO - Обработка команды: громкость 50
+2025-08-10 02:57:14,996 - Assistant - WARNING - Неизвестная команда: громкость 50
+2025-08-10 02:57:39,210 - Assistant - INFO - Компоненты загружены
+2025-08-10 02:57:39,211 - Assistant - INFO - Ассистент инициализирован (без озвучки)
+2025-08-10 02:57:39,211 - Assistant - INFO - Обработка команды: громкость 50
+2025-08-10 02:57:39,211 - Assistant - WARNING - Неизвестная команда: громкость 50
+2025-08-10 02:57:39,211 - Assistant - INFO - Обработка команды: активируй игровой режим
+2025-08-10 02:57:39,212 - Assistant - WARNING - Неизвестный тип действия: None
+2025-08-10 02:57:39,212 - Assistant - INFO - Обработка команды: несуществующая команда
+2025-08-10 02:57:39,212 - Assistant - WARNING - Неизвестная команда: несуществующая команда
+2025-08-10 03:26:35,181 - Main - INFO - Инициализация компонентов...
+2025-08-10 03:26:35,182 - VoiceEngine - INFO - Успешно загружено 19 звуков
+2025-08-10 03:26:35,183 - VoiceEngine - INFO - Голосовой движок инициализирован
+2025-08-10 03:26:35,186 - AudioController - INFO - Аудиоинтерфейс инициализирован. Текущая громкость: 76%
+2025-08-10 03:26:35,187 - Assistant - INFO - Компоненты загружены
+2025-08-10 03:26:35,187 - Assistant - INFO - Компоненты загружены
+2025-08-10 03:26:35,187 - Assistant - INFO - Ассистент инициализирован (без озвучки)
+2025-08-10 03:26:35,187 - Assistant - INFO - Ассистент инициализирован (без озвучки)
+2025-08-10 03:26:36,389 - VoiceRecognizer - INFO - Микрофон откалиброван
+2025-08-10 03:26:36,389 - Main - INFO - Все компоненты загружены
+2025-08-10 03:26:36,389 - Main - INFO - Запуск Sayori v1.0
+2025-08-10 03:26:36,389 - Main - INFO - Ожидаю команды с триггером 'сайори'...
+2025-08-10 03:26:40,578 - VoiceRecognizer - INFO - Распознано: сайори
+2025-08-10 03:26:40,578 - Main - ERROR - Ошибка обработки команды: 'Assistant' object has no attribute 'process_command'
+2025-08-10 03:26:49,097 - VoiceRecognizer - INFO - Распознано: привет
+2025-08-10 03:26:55,979 - VoiceRecognizer - INFO - Распознано: как дела
+2025-08-10 03:27:33,028 - VoiceRecognizer - INFO - Распознано: какая у меня сейчас громкость
+2025-08-10 03:35:35,148 - VoiceRecognizer - INFO - Распознано: models
+2025-08-10 03:51:53,453 - VoiceRecognizer - INFO - Распознано: привет
+2025-08-10 03:52:08,373 - VoiceRecognizer - INFO - Распознано: да бля надо вообще пиздец короче я в ахуе вообще блядь денис пиздец
+2025-08-10 04:33:41,116 - Assistant - CRITICAL - Ошибка инициализации: AudioController.__init__() got an unexpected keyword argument 'max_volume'
+2025-08-11 01:19:49,176 - Assistant - CRITICAL - РћС€РёР±РєР° РёРЅРёС†РёР°Р»РёР·Р°С†РёРё: AudioController.__init__() got an unexpected keyword argument 'max_volume'
+2025-08-11 01:24:13,933 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-11 01:24:13,934 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ (Р±РµР· РѕР·РІСѓС‡РєРё)
+2025-08-11 23:43:25,586 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-11 23:43:25,586 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ (Р±РµР· РѕР·РІСѓС‡РєРё)
+2025-08-11 23:52:03,673 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-11 23:52:03,673 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ (Р±РµР· РѕР·РІСѓС‡РєРё)
+2025-08-11 23:53:15,271 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-11 23:53:15,271 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ (Р±РµР· РѕР·РІСѓС‡РєРё)
+2025-08-11 23:53:21,603 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-11 23:53:21,604 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ (Р±РµР· РѕР·РІСѓС‡РєРё)
+2025-08-11 23:53:49,413 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-11 23:53:49,414 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ (Р±РµР· РѕР·РІСѓС‡РєРё)
+2025-08-11 23:54:15,783 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-11 23:54:15,784 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ (Р±РµР· РѕР·РІСѓС‡РєРё)
+2025-08-11 23:58:16,102 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-11 23:58:16,102 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ (Р±РµР· РѕР·РІСѓС‡РєРё)
+2025-08-11 23:58:21,741 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РїСЂРёРІРµС‚
+2025-08-11 23:58:21,742 - Assistant - INFO - РџСЂРёРІРµС‚СЃС‚РІСѓСЋ!
+2025-08-12 00:03:12,934 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:03:12,934 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ (Р±РµР· РѕР·РІСѓС‡РєРё)
+2025-08-12 00:03:18,699 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РїСЂРёРІРµС‚
+2025-08-12 00:03:18,708 - Assistant - INFO - РџСЂРёРІРµС‚СЃС‚РІСѓСЋ!
+2025-08-12 00:04:49,158 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:04:49,158 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ (Р±РµР· РѕР·РІСѓС‡РєРё)
+2025-08-12 00:04:55,727 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РіСЂРѕРјРєРѕСЃС‚СЊ 30
+2025-08-12 00:04:55,739 - Assistant - INFO - РЈСЃС‚Р°РЅРѕРІР»РµРЅР° РіСЂРѕРјРєРѕСЃС‚СЊ: 30%
+2025-08-12 00:05:57,695 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:05:57,695 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ (Р±РµР· РѕР·РІСѓС‡РєРё)
+2025-08-12 00:06:03,031 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:06:03,032 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ (Р±РµР· РѕР·РІСѓС‡РєРё)
+2025-08-12 00:06:08,923 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:06:08,924 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ (Р±РµР· РѕР·РІСѓС‡РєРё)
+2025-08-12 00:06:43,175 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:06:43,176 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ (Р±РµР· РѕР·РІСѓС‡РєРё)
+2025-08-12 00:06:49,296 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РіСЂРѕРјРєРѕСЃС‚СЊ 100
+2025-08-12 00:19:08,760 - Assistant - CRITICAL - РћС€РёР±РєР° РёРЅРёС†РёР°Р»РёР·Р°С†РёРё: ModeManager.__init__() takes 2 positional arguments but 3 were given
+2025-08-12 00:22:51,568 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:22:51,569 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ
+2025-08-12 00:22:57,768 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РїСЂРёРІРµС‚
+2025-08-12 00:23:03,968 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РїСЂРёРІРµС‚
+2025-08-12 00:23:09,288 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РїСЂРёРІРµС‚
+2025-08-12 00:23:17,432 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: 
+2025-08-12 00:33:42,004 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:33:42,004 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ
+2025-08-12 00:33:47,579 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РїСЂРёРІРµС‚
+2025-08-12 00:33:47,589 - Assistant - INFO - РџСЂРёРІРµС‚СЃС‚РІСѓСЋ РІР°СЃ!
+2025-08-12 00:33:48,718 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РїСЂРёРІРµС‚
+2025-08-12 00:33:54,532 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РєР°Рє РґРµР»Р°
+2025-08-12 00:36:42,373 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:36:42,374 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ
+2025-08-12 00:36:46,966 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РїСЂРёРІРµС‚
+2025-08-12 00:36:47,024 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РїСЂРёРІРµС‚
+2025-08-12 00:36:47,050 - Assistant - INFO - РџСЂРёРІРµС‚СЃС‚РІСѓСЋ РІР°СЃ!
+2025-08-12 00:36:53,218 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РєР°Рє Сѓ С‚РµР±СЏ РґРµР»Р°
+2025-08-12 00:39:23,905 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:39:23,906 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ
+2025-08-12 00:39:30,346 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РїСЂРёРІРµС‚
+2025-08-12 00:39:30,356 - Assistant - INFO - РџСЂРёРІРµС‚СЃС‚РІСѓСЋ РІР°СЃ!
+2025-08-12 00:39:36,420 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РєР°Рє РґРµР»Р°
+2025-08-12 00:41:04,517 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:41:04,518 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ
+2025-08-12 00:41:09,232 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РїСЂРёРІРµС‚
+2025-08-12 00:41:09,261 - Assistant - INFO - РџСЂРёРІРµС‚СЃС‚РІСѓСЋ РІР°СЃ!
+2025-08-12 00:41:12,402 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РїСЂРёРІРµС‚
+2025-08-12 00:41:37,878 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:41:37,878 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ
+2025-08-12 00:41:43,057 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РїСЂРёРІРµС‚
+2025-08-12 00:41:43,087 - Assistant - INFO - РџСЂРёРІРµС‚СЃС‚РІСѓСЋ РІР°СЃ!
+2025-08-12 00:41:43,098 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РїСЂРёРІРµС‚
+2025-08-12 00:46:13,186 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:46:13,186 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ
+2025-08-12 00:46:18,508 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РїСЂРёРІРµС‚
+2025-08-12 00:46:18,517 - Assistant - INFO - РџСЂРёРІРµС‚СЃС‚РІСѓСЋ РІР°СЃ!
+2025-08-12 00:47:32,112 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:47:32,113 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ
+2025-08-12 00:47:37,773 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РіСЂРѕРјРєРѕСЃС‚СЊ РЅР° 70
+2025-08-12 00:47:37,774 - Assistant - WARNING - РќРµРёР·РІРµСЃС‚РЅР°СЏ РєРѕРјР°РЅРґР°: РіСЂРѕРјРєРѕСЃС‚СЊ РЅР° 70
+2025-08-12 00:47:37,802 - Assistant - INFO - РљРѕРјР°РЅРґР° РЅРµ СЂР°СЃРїРѕР·РЅР°РЅР°
+2025-08-12 00:48:37,546 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:48:37,546 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ
+2025-08-12 00:48:44,631 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РіСЂРѕРјРєРѕСЃС‚СЊ 70
+2025-08-12 00:48:44,643 - Assistant - INFO - РЈСЃС‚Р°РЅР°РІР»РёРІР°СЋ РіСЂРѕРјРєРѕСЃС‚СЊ: 70%
+2025-08-12 00:51:41,801 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:51:41,802 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ
+2025-08-12 00:51:46,598 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РїСЂРёРІРµС‚
+2025-08-12 00:51:46,628 - Assistant - INFO - РџСЂРёРІРµС‚СЃС‚РІСѓСЋ РІР°СЃ!
+2025-08-12 00:52:23,874 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:52:23,874 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ
+2025-08-12 00:53:06,160 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РїСЂРёРІРµС‚
+2025-08-12 00:53:06,189 - Assistant - INFO - РџСЂРёРІРµС‚СЃС‚РІСѓСЋ РІР°СЃ!
+2025-08-12 00:53:18,900 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:53:18,901 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ
+2025-08-12 00:53:26,546 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РїСЂРёРІРµС‚
+2025-08-12 00:53:26,576 - Assistant - INFO - РџСЂРёРІРµС‚СЃС‚РІСѓСЋ РІР°СЃ!
+2025-08-12 00:53:58,914 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:53:58,914 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ
+2025-08-12 00:54:04,863 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РёРіСЂРѕРІРѕР№ СЂРµР¶РёРј
+2025-08-12 00:54:04,863 - Assistant - WARNING - РќРµРёР·РІРµСЃС‚РЅР°СЏ РєРѕРјР°РЅРґР°: РёРіСЂРѕРІРѕР№ СЂРµР¶РёРј
+2025-08-12 00:54:04,905 - Assistant - INFO - РљРѕРјР°РЅРґР° РЅРµ СЂР°СЃРїРѕР·РЅР°РЅР°
+2025-08-12 00:54:12,782 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:54:12,782 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ
+2025-08-12 00:54:34,131 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РєР°Рє РґРµР»Р°
+2025-08-12 00:54:34,132 - Assistant - INFO - Р’СЃС‘ РѕС‚Р»РёС‡РЅРѕ, СЂР°Р±РѕС‚Р°СЋ РІ С€С‚Р°С‚РЅРѕРј СЂРµР¶РёРјРµ!
+2025-08-12 00:55:07,756 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:55:07,756 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ
+2025-08-12 00:55:14,425 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РІРєР»СЋС‡Рё СЂР°Р±РѕС‡РёР№ СЂРµР¶РёРј
+2025-08-12 00:55:14,631 - Assistant - INFO - РђРєС‚РёРІРёСЂСѓСЋ СЂРµР¶РёРј: СЂР°Р±РѕС‡РёР№
+2025-08-12 00:55:14,660 - Assistant - INFO - Р’РєР»СЋС‡Р°СЋ СЂР°Р±РѕС‡РёР№ СЂРµР¶РёРј
+2025-08-12 00:55:44,810 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 00:55:44,810 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ
+2025-08-12 00:55:58,667 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: Р°РєС‚РёРІРёСЂСѓР№ РёРіСЂРѕРІРѕР№ СЂРµР¶РёРј
+2025-08-12 00:55:58,995 - Assistant - INFO - РђРєС‚РёРІРёСЂСѓСЋ СЂРµР¶РёРј: РёРіСЂРѕРІРѕР№
+2025-08-12 00:55:59,025 - Assistant - INFO - РђРєС‚РёРІРёСЂСѓСЋ РёРіСЂРѕРІРѕР№ СЂРµР¶РёРј
+2025-08-12 23:19:07,738 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 23:19:07,744 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ
+2025-08-12 23:20:13,349 - Assistant - INFO - РљРѕРјРїРѕРЅРµРЅС‚С‹ Р·Р°РіСЂСѓР¶РµРЅС‹
+2025-08-12 23:20:13,350 - Assistant - INFO - РђСЃСЃРёСЃС‚РµРЅС‚ РёРЅРёС†РёР°Р»РёР·РёСЂРѕРІР°РЅ
+2025-08-12 23:20:23,732 - Assistant - INFO - РћР±СЂР°Р±РѕС‚РєР° РєРѕРјР°РЅРґС‹: РіСЂРѕРјРєРѕСЃС‚СЊ
+2025-08-12 23:20:23,732 - Assistant - WARNING - РќРµРёР·РІРµСЃС‚РЅР°СЏ РєРѕРјР°РЅРґР°: РіСЂРѕРјРєРѕСЃС‚СЊ
+2025-08-12 23:20:23,744 - Assistant - INFO - РљРѕРјР°РЅРґР° РЅРµ СЂР°СЃРїРѕР·РЅР°РЅР°
